@@ -1,1 +1,1 @@
-# monetaClaude
+https://websiteformoneta.github.io/monetaClaude/
